@@ -5,7 +5,7 @@
 <title>望舒 · 分春</title>
 <link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icons/apple-touch-icon.png"><link rel="icon" href="./icons/192.png">
 <meta name="theme-color" content="#102625"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <link rel="modulepreload" href="./assets/index-CetC3RsG.js">
+  <link rel="modulepreload" href="./assets/index-C0KQPeqd.js">
   <script type="module">
     if ('serviceWorker' in navigator && !navigator.serviceWorker.controller) {
       const sw=navigator.serviceWorker
@@ -28,7 +28,7 @@
       addEventListener('pagehide',clear,{once:true})
       addEventListener('gameStable',()=>setTimeout(clear,20000),{once:true})
     }
-    const launch=()=>import('./assets/index-CetC3RsG.js').catch(()=>{
+    const launch=()=>import('./assets/index-C0KQPeqd.js').catch(()=>{
       document.querySelector('#load').textContent='网络连接中断，请重试'
       document.querySelector('#retry').hidden=false
     })
@@ -43,7 +43,7 @@
       }
     }else launch()
   </script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BrF_kYVy.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-CEpA3Sbd.css">
 </head>
 <body>
 <canvas id="game" aria-label="望舒 · 栖桥镇"></canvas>
@@ -78,7 +78,9 @@
   <div id="shade" hidden></div>
   <aside id="page" hidden><header><h2 id="heading"></h2><button id="back" aria-label="返回">×</button></header><div id="entries"></div></aside>
   <div id="qualityBox" hidden><label>画质<select id="quality"><option>自动</option><option>轻</option><option>标准</option><option>精</option><option>极高</option><option>2K</option><option>高清 60</option><option>极致 30</option><option>剧情电影 30</option></select></label>
-    <label>渲染尺寸<output id="resolution"></output></label><button id="download">预下载全部高清资源</button></div>
+    <label>渲染尺寸<output id="resolution"></output></label><small id="screenNote"></small>
+    <div id="storageTools" hidden><button id="download">离线保存</button><button id="trimAssets">释放缓存</button></div>
+    <small id="packStatus" role="status"></small></div>
   <input type="file" id="file" hidden accept="application/json,.json">
   <output id="tip" hidden></output>
 </main>
