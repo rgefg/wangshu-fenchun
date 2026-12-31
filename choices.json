@@ -1,0 +1,281 @@
+{
+ "asui": {
+  "name": "阿穗",
+  "prior": 0.05720848176499118,
+  "current": 0.024225833401782148,
+  "before": 14,
+  "rank": 1,
+  "hold": [],
+  "detail": false
+ },
+ "bamboo_friend": {
+  "name": "竹影",
+  "prior": 0.0750342195403347,
+  "current": 0.042550227000008954,
+  "before": 31,
+  "rank": 10,
+  "hold": [],
+  "detail": false
+ },
+ "broker": {
+  "name": "牙人",
+  "prior": 0.07137886644657947,
+  "current": 0.0370418870173,
+  "before": 24,
+  "rank": 4,
+  "hold": [],
+  "detail": false
+ },
+ "challenger": {
+  "name": "少年",
+  "prior": 0.08788129272071404,
+  "current": 0.04240371777455868,
+  "before": 30,
+  "rank": 10,
+  "hold": [],
+  "detail": true
+ },
+ "child": {
+  "name": "孩子",
+  "prior": 0.05187348305739617,
+  "current": 0.03569028098799724,
+  "before": 2,
+  "rank": 1,
+  "hold": [],
+  "detail": true
+ },
+ "chun": {
+  "name": "春婆",
+  "prior": 0.04239446890462967,
+  "current": 0.022166274167854244,
+  "before": 3,
+  "rank": 1,
+  "hold": [],
+  "detail": true
+ },
+ "courier": {
+  "name": "递信人",
+  "prior": 0.06548773342869653,
+  "current": 0.03648547502563664,
+  "before": 19,
+  "rank": 3,
+  "hold": [],
+  "detail": false
+ },
+ "du": {
+  "name": "杜掌柜",
+  "prior": 0.035241660941738764,
+  "current": 0.02046317147863808,
+  "before": 1,
+  "rank": 1,
+  "hold": [],
+  "detail": true
+ },
+ "ferry_friend": {
+  "name": "阿渡",
+  "prior": 0.06454357137021056,
+  "current": 0.03133280932442857,
+  "before": 17,
+  "rank": 4,
+  "hold": [],
+  "detail": false
+ },
+ "ferryman": {
+  "name": "江叔",
+  "prior": 0.044624845178862234,
+  "current": 0.023901639453102544,
+  "before": 7,
+  "rank": 1,
+  "hold": [],
+  "detail": true
+ },
+ "guard": {
+  "name": "老护院",
+  "prior": 0.06203070196576662,
+  "current": 0.03165047349789094,
+  "before": 18,
+  "rank": 3,
+  "hold": [],
+  "detail": false
+ },
+ "innkeeper": {
+  "name": "伙计",
+  "prior": 0.03826310838686104,
+  "current": 0.02116722620576758,
+  "before": 1,
+  "rank": 1,
+  "hold": [],
+  "detail": false
+ },
+ "ji": {
+  "name": "季衡",
+  "prior": 0.04900449049570807,
+  "current": 0.02336159307266521,
+  "before": 13,
+  "rank": 2,
+  "hold": [],
+  "detail": false
+ },
+ "lantern": {
+  "name": "秦叔",
+  "prior": 0.04380347357656964,
+  "current": 0.01789266605403513,
+  "before": 9,
+  "rank": 1,
+  "hold": [],
+  "detail": false
+ },
+ "lian": {
+  "name": "连翘",
+  "prior": 0.058699791555592046,
+  "current": 0.033750932889808426,
+  "before": 11,
+  "rank": 2,
+  "hold": [],
+  "detail": false
+ },
+ "lotus": {
+  "name": "范伯",
+  "prior": 0.05154373062454144,
+  "current": 0.029010485781054855,
+  "before": 16,
+  "rank": 3,
+  "hold": [],
+  "detail": true
+ },
+ "luoling": {
+  "name": "罗绫",
+  "prior": 0.0689708471740839,
+  "current": 0.036104624871260003,
+  "before": 26,
+  "rank": 1,
+  "hold": [],
+  "detail": false
+ },
+ "mu": {
+  "name": "木生",
+  "prior": 0.03321790887795663,
+  "current": 0.022076339347216953,
+  "before": 1,
+  "rank": 1,
+  "hold": [],
+  "detail": true
+ },
+ "orange": {
+  "name": "橘子",
+  "prior": 0.043662804200926233,
+  "current": 0.02791603955107934,
+  "before": 4,
+  "rank": 2,
+  "hold": [],
+  "detail": false
+ },
+ "porter": {
+  "name": "脚夫",
+  "prior": 0.03398530072895934,
+  "current": 0.02103391309228445,
+  "before": 2,
+  "rank": 2,
+  "hold": [],
+  "detail": true
+ },
+ "portrait": {
+  "name": "石娘",
+  "prior": 0.0596459254194502,
+  "current": 0.02788433470107911,
+  "before": 15,
+  "rank": 1,
+  "hold": [],
+  "detail": true
+ },
+ "receiver": {
+  "name": "芦港老妇",
+  "prior": 0.03707476157441294,
+  "current": 0.01903758022638826,
+  "before": 2,
+  "rank": 1,
+  "hold": [],
+  "detail": true
+ },
+ "ring": {
+  "name": "孟三",
+  "prior": 0.05405333847016538,
+  "current": 0.035557569372641686,
+  "before": 13,
+  "rank": 3,
+  "hold": [],
+  "detail": false
+ },
+ "smith": {
+  "name": "银匠",
+  "prior": 0.024751785067742987,
+  "current": 0.02063048959816009,
+  "before": 1,
+  "rank": 1,
+  "hold": [],
+  "detail": true
+ },
+ "sun": {
+  "name": "孙婆婆",
+  "prior": 0.03720298015181072,
+  "current": 0.020434576147245833,
+  "before": 1,
+  "rank": 1,
+  "hold": [],
+  "detail": true
+ },
+ "tea": {
+  "name": "阿菱",
+  "prior": 0.04442857386626404,
+  "current": 0.03098284214889219,
+  "before": 3,
+  "rank": 2,
+  "hold": [],
+  "detail": false
+ },
+ "tinghe": {
+  "name": "听荷",
+  "prior": 0.04864780894951846,
+  "current": 0.03038230476639217,
+  "before": 7,
+  "rank": 1,
+  "hold": [],
+  "detail": false
+ },
+ "wall_e": {
+  "name": "东边的婆婆",
+  "prior": 0.07284063209444251,
+  "current": 0.029434772274944787,
+  "before": 25,
+  "rank": 3,
+  "hold": [],
+  "detail": true
+ },
+ "wall_w": {
+  "name": "西边的老伯",
+  "prior": 0.04148590506572263,
+  "current": 0.02501438281353284,
+  "before": 6,
+  "rank": 1,
+  "hold": [],
+  "detail": true
+ },
+ "xiaoqi": {
+  "name": "小七",
+  "prior": 0.07726868002564094,
+  "current": 0.037984730709995834,
+  "before": 21,
+  "rank": 3,
+  "hold": [],
+  "detail": true
+ },
+ "yun": {
+  "name": "云岫",
+  "prior": 0.07360366933463919,
+  "current": 0.04099057918626992,
+  "before": 26,
+  "rank": 6,
+  "hold": [],
+  "detail": false
+ }
+}
