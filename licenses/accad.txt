@@ -1,0 +1,6 @@
+Open Motion Project, Male1_B3_Walk.bvh and Male1_C03_Run.bvh by ACCAD/The Ohio State University.
+https://accad.osu.edu/research/motion-lab/mocap-system-and-data
+Licensed under Creative Commons Attribution 3.0.
+https://creativecommons.org/licenses/by/3.0/
+The game uses extracted walking and running cycles, smoothed, resampled and retargeted
+to the upper body of Shen Zhao. The original motion data files are not included.
