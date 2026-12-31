@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>望舒 · 分春</title>
+<link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icons/apple-touch-icon.png"><link rel="icon" href="./icons/192.png">
+<meta name="theme-color" content="#102625"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="modulepreload" href="./assets/index-CetC3RsG.js">
+  <script type="module">
+    if ('serviceWorker' in navigator && !navigator.serviceWorker.controller) {
+      const sw=navigator.serviceWorker
+      const control=new Promise(resolve=>sw.addEventListener('controllerchange',resolve,{once:true}))
+      await Promise.race([
+        sw.register('./sw.js',{updateViaCache:'none'}).then(()=>sw.controller||control).catch(()=>{}),
+        new Promise(resolve=>setTimeout(resolve,18000))
+      ])
+    }
+    const mobile=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)||location.pathname.endsWith('/play.html')
+    const key='start:'+new URL('./',location.href).pathname
+    const clear=()=>{try{sessionStorage.removeItem(key)}catch{}}
+    let failed=false
+    if(mobile){
+      try{
+        const last=Number(sessionStorage.getItem(key))
+        failed=last>0 && Date.now()-last<300000
+        sessionStorage.setItem(key,String(Date.now()))
+      }catch{}
+      addEventListener('pagehide',clear,{once:true})
+      addEventListener('gameStable',()=>setTimeout(clear,20000),{once:true})
+    }
+    const launch=()=>import('./assets/index-CetC3RsG.js').catch(()=>{
+      document.querySelector('#load').textContent='网络连接中断，请重试'
+      document.querySelector('#retry').hidden=false
+    })
+    if(failed){
+      const b=document.querySelector('#retry')
+      document.querySelector('#load').textContent='上次载入意外中断'
+      b.hidden=false
+      b.textContent='轻量模式进入'
+      b.onclick=()=>{
+        if(!location.pathname.endsWith('/play.html')){clear();location.assign('./play.html');return}
+        b.hidden=true;document.querySelector('#load').textContent='正在加载栖桥镇';launch()
+      }
+    }else launch()
+  </script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BrF_kYVy.css">
+</head>
+<body>
+<canvas id="game" aria-label="望舒 · 栖桥镇"></canvas>
+<main id="hud">
+  <div id="play" hidden>
+    <button id="book" aria-label="手记"><svg viewBox="0 0 32 32"><path d="M5 5h21v23H5q-3-2-3-4V5q0-3 3-3h21M8 5v23m4-17h10m-10 5h7M26 7h3v18h-3"/></svg><span><b id="where"></b><small id="intent"></small></span></button>
+    <nav><span id="mood"></span>
+      <button id="camera" aria-label="留影"><svg viewBox="0 0 32 32"><path d="M4 9h6l3-4h6l3 4h6q2 0 2 2v14q0 2-2 2H4q-2 0-2-2V11q0-2 2-2Z"/><circle cx="16" cy="17" r="6"/></svg></button>
+      <button id="menu" aria-label="菜单"><svg viewBox="0 0 32 32"><path d="M4 8h24M4 16h8m8 0h8M4 24h24M14 16l2-2 2 2-2 2Z"/></svg></button>
+    </nav>
+    <div id="labels"></div>
+    <button id="direction" hidden></button>
+    <button id="mail" hidden>笺</button>
+    <div id="actions"><button id="cycle" hidden aria-label="换一个">⇄</button><button id="act" hidden></button></div>
+    <output id="voices" hidden></output>
+  </div>
+  <div id="touch" hidden>
+    <div id="stick"><i></i></div>
+    <button id="run" aria-pressed="false">疾</button>
+    <button id="jump">跃</button>
+  </div>
+  <div id="titles" hidden>
+    <section><div class="seal">分春</div><h1>望舒</h1><p>栖桥镇　·　三月</p>
+    <button id="begin">拆信</button></section>
+    <button id="prefs" aria-label="设置"><svg viewBox="0 0 32 32"><path d="M4 9h5m6 0h13M4 23h14m6 0h4"/><circle cx="12" cy="9" r="3"/><circle cx="21" cy="23" r="3"/></svg></button>
+  </div>
+  <section id="dialog" hidden><div id="speech"><h2 id="speaker"></h2><button id="line"></button><div id="options"></div></div></section>
+  <button id="storyCamera" class="choice" hidden>留影</button>
+  <section id="challenge" hidden></section>
+  <button id="storyMenu" hidden aria-label="菜单"><svg viewBox="0 0 32 32"><path d="M4 8h24M4 16h8m8 0h8M4 24h24M14 16l2-2 2 2-2 2Z"/></svg></button>
+  <div id="frame" hidden></div>
+  <div id="shade" hidden></div>
+  <aside id="page" hidden><header><h2 id="heading"></h2><button id="back" aria-label="返回">×</button></header><div id="entries"></div></aside>
+  <div id="qualityBox" hidden><label>画质<select id="quality"><option>自动</option><option>轻</option><option>标准</option><option>精</option><option>极高</option><option>2K</option><option>高清 60</option><option>极致 30</option><option>剧情电影 30</option></select></label>
+    <label>渲染尺寸<output id="resolution"></output></label><button id="download">预下载全部高清资源</button></div>
+  <input type="file" id="file" hidden accept="application/json,.json">
+  <output id="tip" hidden></output>
+</main>
+<div id="loading"><h1>望舒</h1><div id="load">正在加载栖桥镇</div><button hidden id="retry" onclick="location.reload()">重试</button></div>
+</body>
+</html>
