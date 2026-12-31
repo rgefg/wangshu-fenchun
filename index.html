@@ -1,11 +1,24 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1,maximum-scale=1,viewport-fit=cover,user-scalable=no">
+<script>
+  // Safari can start a page gesture across two different HUD controls.
+  // Cancel only browser defaults. Camera and joystick still receive pointers.
+  (()=>{
+    const opts={capture:true,passive:false}
+    const block=e=>{if(e.cancelable)e.preventDefault()}
+    for(const type of ['gesturestart','gesturechange','gestureend'])
+      document.addEventListener(type,block,opts)
+    document.addEventListener('touchmove',e=>{
+      if(e.touches.length>1 || (typeof e.scale==='number' && e.scale!==1))block(e)
+    },opts)
+  })()
+</script>
 <title>望舒 · 分春</title>
 <link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icons/apple-touch-icon.png"><link rel="icon" href="./icons/192.png">
 <meta name="theme-color" content="#102625"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <link rel="modulepreload" href="./assets/index-C0KQPeqd.js">
+  <link rel="modulepreload" href="./assets/index-C4ZQ88_q.js">
   <script type="module">
     if ('serviceWorker' in navigator && !navigator.serviceWorker.controller) {
       const sw=navigator.serviceWorker
@@ -28,7 +41,7 @@
       addEventListener('pagehide',clear,{once:true})
       addEventListener('gameStable',()=>setTimeout(clear,20000),{once:true})
     }
-    const launch=()=>import('./assets/index-C0KQPeqd.js').catch(()=>{
+    const launch=()=>import('./assets/index-C4ZQ88_q.js').catch(()=>{
       document.querySelector('#load').textContent='网络连接中断，请重试'
       document.querySelector('#retry').hidden=false
     })
@@ -43,7 +56,7 @@
       }
     }else launch()
   </script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CEpA3Sbd.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-BodgyX4y.css">
 </head>
 <body>
 <canvas id="game" aria-label="望舒 · 栖桥镇"></canvas>
